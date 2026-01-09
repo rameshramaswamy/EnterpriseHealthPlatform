@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+numpy
+pandas
+hmmlearn
+mlflow
+pydantic
+pydantic-settings
+orjson
+scikit-learn

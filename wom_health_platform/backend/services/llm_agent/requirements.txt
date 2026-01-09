@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+langchain
+langchain-community
+langchain-openai
+langgraph
+chromadb
+tiktoken
+nemoguardrails
+orjson
+requests

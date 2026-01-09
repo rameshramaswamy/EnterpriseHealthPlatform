@@ -1,0 +1,6 @@
+kafka-python
+boto3
+pydantic
+pydantic-settings
+orjson
+feast
